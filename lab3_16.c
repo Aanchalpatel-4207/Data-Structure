@@ -1,0 +1,20 @@
+#include<stdio.h>
+void main()
+{
+	int n,i;
+	
+	printf("Enter num of elements=");
+	scanf("%d",&n);
+	
+	int a[n];
+	
+	for(i=0;i<n;i++)
+	{
+		printf("Enter elements=");
+		scanf("%d",&a[i]);
+	}
+	for(i=0;i<n;i++)
+	{
+		printf("\nElements=%d",a[i]);
+	}
+}
